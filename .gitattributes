@@ -1,0 +1,4 @@
+# Every file is kept byte for byte on every system, so that
+# SHA256SUMS.txt and verify.py agree after a checkout: a cartridge
+# whose line ends were changed is no longer the cartridge of the book.
+* -text

@@ -1,0 +1,829 @@
+[
+ {
+  "facts": {
+   "here": {
+    "moon_at": "6"
+   },
+   "step": {
+    "moon_at": "106"
+   }
+  },
+  "folder": "01-village-at-night/01a-moon-on-the-left",
+  "id": "01a",
+  "kind": "variant",
+  "new": "moon_x=6",
+  "old": "moon_x=106",
+  "proved": true,
+  "step": 1,
+  "tab": "data",
+  "title": "The moon on the left"
+ },
+ {
+  "facts": {
+   "here": {
+    "name": "village of ghosts"
+   },
+   "step": {
+    "name": "village of mortals"
+   }
+  },
+  "folder": "01-village-at-night/01b-another-name",
+  "id": "01b",
+  "kind": "variant",
+  "new": "\"village of ghosts\"",
+  "old": "\"village of mortals\"",
+  "proved": true,
+  "step": 1,
+  "tab": "data",
+  "title": "Another name"
+ },
+ {
+  "facts": {
+   "here": {
+    "drawn": "2",
+    "shown": "1"
+   },
+   "step": {
+    "drawn": "3",
+    "shown": "129"
+   }
+  },
+  "folder": "01-village-at-night/01x-colours-of-the-day",
+  "id": "01x",
+  "kind": "break",
+  "new": "pal(s[i],s[i+1])",
+  "old": "pal(s[i],s[i+1],1)",
+  "proved": true,
+  "step": 1,
+  "tab": "level",
+  "title": "The colours of the day"
+ },
+ {
+  "facts": {
+   "here": {
+    "cam": "100"
+   },
+   "step": {
+    "cam": "200"
+   }
+  },
+  "folder": "02-scrolling/02a-slow-camera",
+  "id": "02a",
+  "kind": "variant",
+  "new": " if (btn(0)) cam-=1\n if (btn(1)) cam+=1",
+  "old": " if (btn(0)) cam-=2\n if (btn(1)) cam+=2",
+  "proved": true,
+  "step": 2,
+  "tab": "main",
+  "title": "A slow camera"
+ },
+ {
+  "facts": {
+   "here": {
+    "cam": "448"
+   },
+   "step": {
+    "cam": "896"
+   }
+  },
+  "folder": "02-scrolling/02b-half-a-village",
+  "id": "02b",
+  "kind": "variant",
+  "new": "cam_max=448",
+  "old": "cam_max=896",
+  "proved": true,
+  "step": 2,
+  "tab": "level",
+  "title": "Half a village"
+ },
+ {
+  "facts": {
+   "here": {
+    "cam": "160"
+   },
+   "step": {
+    "cam": "160"
+   }
+  },
+  "folder": "02-scrolling/02x-map-at-the-edge",
+  "id": "02x",
+  "kind": "break",
+  "new": "map(cam\\8,0,0,0,17,11)",
+  "old": "map(cam\\8,0,cam\\8*8,0,17,11)",
+  "proved": true,
+  "step": 2,
+  "tab": "level",
+  "title": "The map drawn at the edge"
+ },
+ {
+  "facts": {
+   "here": {
+    "rise": "45"
+   },
+   "step": {
+    "rise": "23"
+   }
+  },
+  "folder": "03-oscar/03a-higher-jump",
+  "id": "03a",
+  "kind": "variant",
+  "new": "jump_speed=0x2",
+  "old": "jump_speed=0x1.72",
+  "proved": true,
+  "step": 3,
+  "tab": "oscar",
+  "title": "A higher jump"
+ },
+ {
+  "facts": {
+   "here": {
+    "speed": "1",
+    "x": "53"
+   },
+   "step": {
+    "speed": "0.625",
+    "x": "44"
+   }
+  },
+  "folder": "03-oscar/03b-faster-walk",
+  "id": "03b",
+  "kind": "variant",
+  "new": "walk_max=0x1",
+  "old": "walk_max=0x0.a",
+  "proved": true,
+  "step": 3,
+  "tab": "oscar",
+  "title": "A faster walk"
+ },
+ {
+  "facts": {
+   "here": {
+    "ground": "false",
+    "picture": "6",
+    "rise": "0"
+   },
+   "step": {
+    "ground": "true",
+    "picture": "1",
+    "rise": "10"
+   }
+  },
+  "folder": "03-oscar/03x-one-jump-only",
+  "id": "03x",
+  "kind": "break",
+  "new": "    o_vy=0",
+  "old": "    o_vy=0\n    o_ground=true",
+  "proved": true,
+  "step": 3,
+  "tab": "oscar",
+  "title": "One jump only"
+ },
+ {
+  "facts": {
+   "here": {
+    "energy": "24",
+    "presses": "100"
+   },
+   "step": {
+    "energy": "0",
+    "presses": "25"
+   }
+  },
+  "folder": "04-bat/04a-tireless-bat",
+  "id": "04a",
+  "kind": "variant",
+  "new": "flap_cost=0",
+  "old": "flap_cost=1",
+  "proved": true,
+  "step": 4,
+  "tab": "bat",
+  "title": "A tireless bat"
+ },
+ {
+  "facts": {
+   "here": {
+    "frames": "123",
+    "top": "20"
+   },
+   "step": {
+    "frames": "60",
+    "top": "20"
+   }
+  },
+  "folder": "04-bat/04b-slow-descent",
+  "id": "04b",
+  "kind": "variant",
+  "new": "bat_fall=0x0.3",
+  "old": "bat_fall=0x0.85",
+  "proved": true,
+  "step": 4,
+  "tab": "bat",
+  "title": "A slow descent"
+ },
+ {
+  "facts": {
+   "here": {
+    "bat": "false",
+    "energy": "0",
+    "top": "17"
+   },
+   "step": {
+    "bat": "true",
+    "energy": "23",
+    "top": "6"
+   }
+  },
+  "folder": "04-bat/04x-a-beat-every-frame",
+  "id": "04x",
+  "kind": "break",
+  "new": " if held(4) then",
+  "old": " if pressed(4) then",
+  "proved": true,
+  "step": 4,
+  "tab": "bat",
+  "title": "A beat every frame"
+ },
+ {
+  "facts": {
+   "here": {
+    "found": "1",
+    "frames": "57"
+   },
+   "step": {
+    "found": "0",
+    "frames": "80"
+   }
+  },
+  "folder": "05-heirlooms-and-gate/05a-chalice-on-the-street",
+  "id": "05a",
+  "kind": "variant",
+  "new": "relic,6,8",
+  "old": "relic,22,5",
+  "proved": true,
+  "step": 5,
+  "tab": "data",
+  "title": "The chalice on the street"
+ },
+ {
+  "facts": {
+   "here": {
+    "dawn": "3600"
+   },
+   "step": {
+    "dawn": "7200"
+   }
+  },
+  "folder": "05-heirlooms-and-gate/05b-night-of-one-minute",
+  "id": "05b",
+  "kind": "variant",
+  "new": "night_step=225",
+  "old": "night_step=450",
+  "proved": true,
+  "step": 5,
+  "tab": "objects",
+  "title": "A night of one minute"
+ },
+ {
+  "facts": {
+   "here": {
+    "found": "18",
+    "gate": "0",
+    "score": "900"
+   },
+   "step": {
+    "found": "1",
+    "gate": "120",
+    "score": "50"
+   }
+  },
+  "folder": "05-heirlooms-and-gate/05x-taken-again-and-again",
+  "id": "05x",
+  "kind": "break",
+  "new": "   found+=1",
+  "old": "   got[i]=true\n   found+=1",
+  "proved": true,
+  "step": 5,
+  "tab": "objects",
+  "title": "Taken again and again"
+ },
+ {
+  "facts": {
+   "here": {
+    "from": "84",
+    "to": "124",
+    "x": "104"
+   },
+   "step": {
+    "from": "147",
+    "to": "229",
+    "x": "188"
+   }
+  },
+  "folder": "06-enemies/06a-watchman-at-the-start",
+  "id": "06a",
+  "kind": "variant",
+  "new": "watchman,104,84,124,72,1",
+  "old": "watchman,188,147,229,72,1",
+  "proved": true,
+  "step": 6,
+  "tab": "data",
+  "title": "A watchman at the start"
+ },
+ {
+  "facts": {
+   "here": {
+    "after": "4"
+   },
+   "step": {
+    "after": "6"
+   }
+  },
+  "folder": "06-enemies/06b-hard-night",
+  "id": "06b",
+  "kind": "variant",
+  "new": "hit_damage=4",
+  "old": "hit_damage=2",
+  "proved": true,
+  "step": 6,
+  "tab": "enemies",
+  "title": "A hard night"
+ },
+ {
+  "facts": {
+   "here": {
+    "back": "82",
+    "next": "4",
+    "safe": "0"
+   },
+   "step": {
+    "back": "462",
+    "next": "6",
+    "safe": "59"
+   }
+  },
+  "folder": "06-enemies/06x-no-time-to-blink",
+  "id": "06x",
+  "kind": "break",
+  "new": " health=max(health-hit_damage,0)",
+  "old": " health=max(health-hit_damage,0)\n o_safe=safe_frames",
+  "proved": true,
+  "step": 6,
+  "tab": "enemies",
+  "title": "No time to blink"
+ },
+ {
+  "facts": {
+   "here": {
+    "level": "3",
+    "name": "the wild wood"
+   },
+   "step": {
+    "level": "1",
+    "name": "village of mortals"
+   }
+  },
+  "folder": "07-packed-levels/07a-begin-in-the-wood",
+  "id": "07a",
+  "kind": "variant",
+  "new": "first=3",
+  "old": "first=1",
+  "proved": true,
+  "step": 7,
+  "tab": "data",
+  "title": "Begin in the wood"
+ },
+ {
+  "facts": {
+   "here": {
+    "changes": "4",
+    "column": "66"
+   },
+   "step": {
+    "changes": "8",
+    "column": "66"
+   }
+  },
+  "folder": "07-packed-levels/07b-slower-wisps",
+  "id": "07b",
+  "kind": "variant",
+  "new": "(tick\\10+c+c\\2)%4",
+  "old": "(tick\\5+c+c\\2)%4",
+  "proved": true,
+  "step": 7,
+  "tab": "level",
+  "title": "Slower wisps"
+ },
+ {
+  "facts": {
+   "here": {
+    "empty": "708",
+    "same": "1403"
+   },
+   "step": {
+    "empty": "627",
+    "same": "1626"
+   }
+  },
+  "folder": "07-packed-levels/07x-copied-from-nowhere",
+  "id": "07x",
+  "kind": "break",
+  "new": "local back=n%32",
+  "old": "local back=n%32+1",
+  "proved": true,
+  "step": 7,
+  "tab": "level",
+  "title": "Copied from nowhere"
+ },
+ {
+  "facts": {
+   "here": {
+    "before": "16",
+    "frames": "24"
+   },
+   "step": {
+    "before": "4",
+    "frames": "12"
+   }
+  },
+  "folder": "08-staff/08a-slower-blow",
+  "id": "08a",
+  "kind": "variant",
+  "new": "blow_frames=24",
+  "old": "blow_frames=12",
+  "proved": true,
+  "step": 8,
+  "tab": "staff",
+  "title": "A slower blow"
+ },
+ {
+  "facts": {
+   "here": {
+    "at16": "true",
+    "at20": "true",
+    "at27": "true",
+    "at28": "false"
+   },
+   "step": {
+    "at16": "true",
+    "at20": "false",
+    "at27": "false",
+    "at28": "false"
+   }
+  },
+  "folder": "08-staff/08b-longer-staff",
+  "id": "08b",
+  "kind": "variant",
+  "new": "strike_reach=20",
+  "old": "strike_reach=9",
+  "proved": true,
+  "step": 8,
+  "tab": "staff",
+  "title": "A longer staff"
+ },
+ {
+  "facts": {
+   "here": {
+    "smoke": "4",
+    "struck": "4"
+   },
+   "step": {
+    "smoke": "0",
+    "struck": "4"
+   }
+  },
+  "folder": "08-staff/08x-smoke-that-stays",
+  "id": "08x",
+  "kind": "break",
+  "new": "  if e.gone then\n  elseif",
+  "old": "  if e.gone then\n   if (e.puff>0) e.puff-=1\n  elseif",
+  "proved": true,
+  "step": 8,
+  "tab": "enemies",
+  "title": "Smoke that stays"
+ },
+ {
+  "facts": {
+   "here": {
+    "moved": "2.1875"
+   },
+   "step": {
+    "moved": "4.375"
+   }
+  },
+  "folder": "09-castle/09a-slower-pass",
+  "id": "09a",
+  "kind": "variant",
+  "new": " {0x0.46,0x0.5,31,72,64},",
+  "old": " {0x0.8c,0x0.a0,31,72,64},",
+  "proved": true,
+  "step": 9,
+  "tab": "data",
+  "title": "A slower pass"
+ },
+ {
+  "facts": {
+   "here": {
+    "highest": "50",
+    "lowest": "62"
+   },
+   "step": {
+    "highest": "56",
+    "lowest": "56"
+   }
+  },
+  "folder": "09-castle/09b-flying-goats",
+  "id": "09b",
+  "kind": "variant",
+  "new": "goat,flyer,48,1,7,7,1",
+  "old": "goat,patrol,48,1,7,7,1",
+  "proved": true,
+  "step": 9,
+  "tab": "data",
+  "title": "Flying goats"
+ },
+ {
+  "facts": {
+   "here": {
+    "seventh": "7"
+   },
+   "step": {
+    "eighth": "8",
+    "seventh": "7"
+   }
+  },
+  "folder": "09-castle/09x-a-list-one-short",
+  "id": "09x",
+  "kind": "break",
+  "new": " 0,0,2,2,4,4,6",
+  "old": " 0,0,2,2,4,4,6,6",
+  "proved": true,
+  "step": 9,
+  "tab": "data",
+  "title": "A list one number short"
+ },
+ {
+  "facts": {
+   "here": {
+    "blows": "4",
+    "fast": "true",
+    "hits": "4",
+    "top": "49"
+   },
+   "step": {
+    "blows": "8",
+    "fast": "false",
+    "hits": "8",
+    "top": "49"
+   }
+  },
+  "folder": "10-tom/10a-four-blows",
+  "id": "10a",
+  "kind": "variant",
+  "new": "tom_hits=4",
+  "old": "tom_hits=8",
+  "proved": true,
+  "step": 10,
+  "tab": "tom",
+  "title": "Four blows for Tom"
+ },
+ {
+  "facts": {
+   "here": {
+    "blows": "8",
+    "fast": "false",
+    "hits": "8",
+    "top": "33"
+   },
+   "step": {
+    "blows": "8",
+    "fast": "false",
+    "hits": "8",
+    "top": "49"
+   }
+  },
+  "folder": "10-tom/10b-higher-leaps",
+  "id": "10b",
+  "kind": "variant",
+  "new": "leap_up=0x3.4",
+  "old": "leap_up=0x2.8",
+  "proved": true,
+  "step": 10,
+  "tab": "tom",
+  "title": "Higher leaps"
+ },
+ {
+  "facts": {
+   "here": {
+    "blows": "8",
+    "face": "-1",
+    "fast": "false",
+    "hits": "8",
+    "top": "49"
+   },
+   "step": {
+    "blows": "8",
+    "face": "-1",
+    "fast": "false",
+    "hits": "8",
+    "top": "49"
+   }
+  },
+  "folder": "10-tom/10x-tom-not-turned-round",
+  "id": "10x",
+  "kind": "break",
+  "new": "  t_y-24,3,3)",
+  "old": "  t_y-24,3,3,t_face<0)",
+  "proved": true,
+  "step": 10,
+  "tab": "tom",
+  "title": "Tom not turned round"
+ },
+ {
+  "facts": {
+   "here": {
+    "first": "m8.0.7",
+    "starts": "1"
+   },
+   "step": {
+    "first": "m0.0.7",
+    "starts": "1"
+   }
+  },
+  "folder": "11-music/11a-toms-theme-in-the-village",
+  "id": "11a",
+  "kind": "variant",
+  "new": "theme=8",
+  "old": "theme=0",
+  "proved": true,
+  "step": 11,
+  "tab": "data",
+  "title": "Tom's theme in the village"
+ },
+ {
+  "facts": {
+   "here": {
+    "first": "m0.2000.7",
+    "starts": "1"
+   },
+   "step": {
+    "first": "m0.0.7",
+    "starts": "1"
+   }
+  },
+  "folder": "11-music/11b-theme-comes-in-slowly",
+  "id": "11b",
+  "kind": "variant",
+  "new": "music(theme,2000,7)",
+  "old": "music(theme,0,7)",
+  "proved": true,
+  "step": 11,
+  "tab": "sound",
+  "title": "The theme comes in slowly"
+ },
+ {
+  "facts": {
+   "here": {
+    "first": "m0.0.7",
+    "starts": "121"
+   },
+   "step": {
+    "first": "m0.0.7",
+    "starts": "1"
+   }
+  },
+  "folder": "11-music/11x-theme-begun-again-every-frame",
+  "id": "11x",
+  "kind": "break",
+  "new": "function _update60()\n start_music()",
+  "old": "function _update60()",
+  "proved": true,
+  "step": 11,
+  "tab": "main",
+  "title": "The theme, begun again at every frame"
+ },
+ {
+  "facts": {
+   "here": {
+    "state": "3",
+    "words": "the wolf is gone for good!"
+   },
+   "step": {
+    "state": "3",
+    "words": "tom darkfang has fled!"
+   }
+  },
+  "folder": "12-title-and-ends/12a-other-words-at-the-end",
+  "id": "12a",
+  "kind": "variant",
+  "new": "the wolf is gone for good!",
+  "old": "tom darkfang has fled!",
+  "proved": true,
+  "step": 12,
+  "tab": "states",
+  "title": "Other words at the end"
+ },
+ {
+  "facts": {
+   "here": {
+    "level": "2",
+    "score": "263"
+   },
+   "step": {
+    "level": "2",
+    "score": "208"
+   }
+  },
+  "folder": "12-title-and-ends/12b-night-worth-more",
+  "id": "12b",
+  "kind": "variant",
+  "new": "night_score=10",
+  "old": "night_score=5",
+  "proved": true,
+  "step": 12,
+  "tab": "states",
+  "title": "A night worth more"
+ },
+ {
+  "facts": {
+   "here": {
+    "level2": "72",
+    "level3": "268",
+    "level4": "464",
+    "level5": "660",
+    "level6": "856",
+    "level7": "1052",
+    "level8": "1248"
+   },
+   "step": {
+    "level": "2",
+    "level2": "72"
+   }
+  },
+  "folder": "12-title-and-ends/12x-a-game-that-plays-itself",
+  "id": "12x",
+  "kind": "break",
+  "new": "  if tally() then\n   enter(level+1)",
+  "old": "  if tally() then\n   state=0\n   enter(level+1)",
+  "proved": true,
+  "step": 12,
+  "tab": "states",
+  "title": "A game that plays itself"
+ },
+ {
+  "facts": {
+   "here": {
+    "sfx": "s60.3.8.7"
+   },
+   "step": {
+    "sfx": "s56.3.22.10"
+   }
+  },
+  "folder": "13-complete/13a-another-sound-for-the-jump",
+  "id": "13a",
+  "kind": "variant",
+  "new": "fx_jump=4",
+  "old": "fx_jump=1",
+  "proved": true,
+  "step": 13,
+  "tab": "data",
+  "title": "Another sound for the jump"
+ },
+ {
+  "facts": {
+   "here": {
+    "sfx": "s56.3.22.4"
+   },
+   "step": {
+    "sfx": "s56.3.22.10"
+   }
+  },
+  "folder": "13-complete/13b-shorter-jump-sound",
+  "id": "13b",
+  "kind": "variant",
+  "new": " 56,22,4,",
+  "old": " 56,22,10,",
+  "proved": true,
+  "step": 13,
+  "tab": "data",
+  "title": "A shorter jump sound"
+ },
+ {
+  "facts": {
+   "here": {
+    "sfx": "s56.3.22.[nil]"
+   },
+   "step": {
+    "sfx": "s56.3.22.10"
+   }
+  },
+  "folder": "13-complete/13x-an-effect-with-no-end",
+  "id": "13x",
+  "kind": "break",
+  "new": "sfx(fx[n-2],3,fx[n-1])",
+  "old": "sfx(fx[n-2],3,fx[n-1],fx[n])",
+  "proved": true,
+  "step": 13,
+  "tab": "sound",
+  "title": "An effect with no end"
+ }
+]

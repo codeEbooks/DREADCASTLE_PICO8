@@ -1,0 +1,8 @@
+# Your own copies of the cartridges, and what the systems and Python
+# leave in folders.
+mycopy.p8
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+desktop.ini

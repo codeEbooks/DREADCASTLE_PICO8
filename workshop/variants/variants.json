@@ -1,0 +1,161 @@
+{
+ "mark": "59c4105a211a2dcd",
+ "experiments": [
+  {
+   "id": "01a",
+   "step": 1,
+   "kind": "variant",
+   "title": "Tom's pictures on the last rows",
+   "folder": "01-open-a-level/01a-toms-pictures-on-the-last-rows",
+   "tab": "workshop",
+   "old": "tom_at=0x1400",
+   "new": "tom_at=0x1a00",
+   "tokens": 450,
+   "facts": {
+    "row": [
+     10,
+     13
+    ],
+    "sprite": [
+     160,
+     208
+    ],
+    "over": [
+     0,
+     512
+    ]
+   },
+   "shot": "01a-sprite-editor-tab-3"
+  },
+  {
+   "id": "01b",
+   "step": 1,
+   "kind": "variant",
+   "title": "What is drawn outside stays",
+   "folder": "01-open-a-level/01b-what-is-drawn-outside-stays",
+   "tab": "workshop",
+   "old": " memset(store,0,room+256)",
+   "new": " --memset(store,0,room+256)",
+   "tokens": 443,
+   "facts": {
+    "kept": [
+     0,
+     7
+    ]
+   },
+   "shot": null
+  },
+  {
+   "id": "01x",
+   "step": 1,
+   "kind": "break",
+   "title": "Rows and tiles the wrong way round",
+   "folder": "01-open-a-level/01x-rows-and-tiles-the-wrong-way-round",
+   "tab": "workshop",
+   "old": "  for x=y,y+60,4 do\n   for i=x,x+448,64 do",
+   "new": "  for x=y,y+448,64 do\n   for i=x,x+60,4 do",
+   "tokens": 450,
+   "facts": {
+    "in_place": [
+     3584,
+     859
+    ]
+   },
+   "shot": "01x-sprite-editor-tab-1"
+  },
+  {
+   "id": "02a",
+   "step": 2,
+   "kind": "variant",
+   "title": "A quicker, weaker packer",
+   "folder": "02-pack-it-back/02a-a-quicker-weaker-packer",
+   "tab": "squeeze",
+   "old": "  for d=1,min(at,1024) do",
+   "new": "  for d=1,min(at,256) do",
+   "tokens": 1038,
+   "facts": {
+    "left": [
+     2127,
+     2067
+    ],
+    "took": [
+     "6.6",
+     "2.4"
+    ],
+    "all_left": [
+     2127,
+     1892
+    ],
+    "near_left": [
+     2127,
+     1771
+    ],
+    "near_took": [
+     "6.6",
+     "0.6"
+    ],
+    "far_left": [
+     2127,
+     2174
+    ],
+    "far_wrong": [
+     0,
+     1943
+    ]
+   },
+   "shot": "02a-menu-after-z"
+  },
+  {
+   "id": "02b",
+   "step": 2,
+   "kind": "variant",
+   "title": "How full the store is",
+   "folder": "02-pack-it-back/02b-how-full-the-store-is",
+   "tab": "workshop",
+   "old": "   msg=\"packed. left: \"..left",
+   "new": "   msg=\"packed. full: \"..\n    (room-left)\\(room\\100)..\"%\"",
+   "tokens": 1048,
+   "facts": {
+    "msg": [
+     "packed. left: 2127",
+     "packed. full: 80%"
+    ],
+    "quick": [
+     80,
+     0
+    ],
+    "times": [
+     862500,
+     10532
+    ]
+   },
+   "shot": "02b-menu-after-z"
+  },
+  {
+   "id": "02x",
+   "step": 2,
+   "kind": "break",
+   "title": "An index left as it was",
+   "folder": "02-pack-it-back/02x-an-index-left-as-it-was",
+   "tab": "workshop",
+   "old": "  poke2(new+i*2,o)",
+   "new": "  poke2(new+i*2,%(old+i*2))",
+   "tokens": 1044,
+   "facts": {
+    "left": [
+     2139,
+     2139
+    ],
+    "gates": [
+     8,
+     0
+    ],
+    "wrong": [
+     0,
+     5109
+    ]
+   },
+   "shot": "02x-title-of-the-game"
+  }
+ ]
+}
